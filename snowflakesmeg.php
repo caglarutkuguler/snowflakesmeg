@@ -45,7 +45,7 @@ class Snowflakesmeg extends Module implements WidgetInterface
     {
         $this->name = 'snowflakesmeg';
         $this->tab = 'front_office_features';
-        $this->version = '2.1.1';
+        $this->version = '2.1.2';
         $this->author = 'MEG Venture';
         $this->need_instance = 0;
         $this->module_key = 'a67eacc637922bc344faab514f05f59a';
@@ -73,13 +73,13 @@ class Snowflakesmeg extends Module implements WidgetInterface
 
         return $this->registerHook('displayBeforeBodyClosingTag')
             && $this->registerHook('actionFrontControllerSetMedia')
-            && MegVentureReviewNudge::onInstall();
+            && SnowflakesmegReviewNudge::onInstall();
     }
 
     public function uninstall()
     {
         require_once dirname(__FILE__) . '/classes/MegVentureReviewNudge.php';
-        MegVentureReviewNudge::onUninstall();
+        SnowflakesmegReviewNudge::onUninstall();
 
         // Only the module's own prefixed keys. The bare 1.x names ('SNOWFLAKES',
         // 'sizesnowflakes') are left alone: configuration is shop-wide and the
@@ -145,8 +145,8 @@ class Snowflakesmeg extends Module implements WidgetInterface
         // May redirect (review click) — before anything renders on purpose.
         // Concatenated configure URL on purpose: getAdminLink()'s $params
         // argument does not exist on the oldest supported cores.
-        $nudge = MegVentureReviewNudge::handleRequest($this)
-            . MegVentureReviewNudge::render(
+        $nudge = SnowflakesmegReviewNudge::handleRequest($this)
+            . SnowflakesmegReviewNudge::render(
                 $this,
                 $this->context->link->getAdminLink('AdminModules', true) . '&configure=' . $this->name
             );

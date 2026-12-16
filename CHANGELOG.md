@@ -2,6 +2,12 @@
 
 All notable changes to **Snow Effects - Christmas and Winter Atmosphere** (`snowflakesmeg`).
 
+## 2.1.2
+
+### Fixed
+
+- **Installing this module in the same step as another MEG Venture module no longer stops with an error.** When two of our modules were installed in one request, for example by a theme that brings its modules along, PHP stopped with "Cannot declare class MegVentureReviewNudge". The class now has its own name in this module (`SnowflakesmegReviewNudge`). Settings and behaviour are unchanged.
+
 ## 2.1.1
 
 ### Added
