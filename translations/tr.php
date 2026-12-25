@@ -117,3 +117,13 @@ $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b0
 $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Tamam, bir daha sormayacağız.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Bu modülün güncellemelerini tek tıkla almak için ücretsiz MEG Venture Updates modülünü kurun.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Nasıl çalışır';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_0daa6b6cbc37695bdaef5742d180b0e3'] = 'Kar ve Mevsimsel Efektler - Noel, Sonbahar, Halloween, Sevgililer Günü ve Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_aac6ac79186b7f528783f57897f09f6f'] = 'Otomatik, takvimi izler: 7 ila 14 Şubat arası kalpler, 23 Eylül’den itibaren sonbahar yaprakları, 24 ila 31 Ekim arası Halloween, Black Friday’den önceki pazartesiden Cyber Monday’e kadar konfeti, 1 ila 26 Aralık arası Noel karışımı ve 6 Şubat’a kadar klasik kar yağışı. Yılın geri kalanında hiçbir şey gösterilmez.';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_577b238517c6df9d205985e416fedaa1'] = 'Otomatik - takvimi izler';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_3360f21b3198d1a3e746ae2e4b9dfe14'] = 'Sonbahar yaprakları';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_1d75493cf065acf9c3740d2352c0dc81'] = 'Sevgililer Günü kalpleri';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_ff7f9b8de5f1813ef394bf533bb5a526'] = 'Black Friday konfetisi';
+$_MODULE['<{snowflakesmeg}prestashop>configure_56fca7003166639e4f298f0fb2499e61'] = 'Otomatik takvim: bugün ziyaretçileriniz şunu görüyor: %s.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_75f446c93fa3fe450251db179b046cf1'] = 'Otomatik takvim bugün hiçbir şey göstermez.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_c6759a6e343fc02361a7e109a0dac012'] = 'Sonraki: %1$s, %2$s tarihinden itibaren. Aşağıdaki önizleme bunu gösterir.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_2f8bd4da79853ebb71cecd4e5cebac0e'] = 'Bir tema seçin: klasik kar yağışı, Noel karışımı, sonbahar yaprakları, Halloween, Sevgililer Günü kalpleri veya Black Friday konfetisi - ya da takvimin sizin için seçmesine izin verin.';

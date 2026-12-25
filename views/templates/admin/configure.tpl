@@ -21,7 +21,7 @@
         <p>{l s='This module adds a snowfall effect to every page of your shop, in pure CSS: no JavaScript, no external files, no measurable impact on page speed.' mod='snowflakesmeg'}</p>
         <ol style="margin-bottom: 10px;">
             <li>{l s='Turn the snow on with the "Let it snow" switch below.' mod='snowflakesmeg'}</li>
-            <li>{l s='Pick a theme: classic white snowfall, or a Christmas mix with bells, trees, snowmen and gifts.' mod='snowflakesmeg'}</li>
+            <li>{l s='Pick a theme: classic snowfall, the Christmas mix, autumn leaves, Halloween, Valentine hearts or Black Friday confetti - or let the calendar choose for you.' mod='snowflakesmeg'}</li>
             <li>{l s='Adjust the size, amount, speed and color of the flakes to match your design.' mod='snowflakesmeg'}</li>
             <li>{l s='Optional: set the first and last day of snow, and the effect starts and stops by itself - perfect for the holiday season.' mod='snowflakesmeg'}</li>
         </ol>
@@ -43,6 +43,16 @@
                 {if $sfm_to}
                     {l s='It will stop automatically after %s.' sprintf=[$sfm_to|escape:'html':'UTF-8'] mod='snowflakesmeg'}
                 {/if}
+                {if $sfm_auto && $sfm_today_label}
+                    {l s='Automatic calendar: today your visitors see %s.' sprintf=[$sfm_today_label|escape:'html':'UTF-8'] mod='snowflakesmeg'}
+                {/if}
+            </div>
+        {elseif $sfm_status == 'idle'}
+            <div class="alert alert-info" style="margin-bottom: 15px;">
+                {l s='The automatic calendar shows nothing today.' mod='snowflakesmeg'}
+                {if $sfm_next_date}
+                    {l s='Next: %1$s, from %2$s. The preview below shows it.' sprintf=[$sfm_next_label|escape:'html':'UTF-8', $sfm_next_date|escape:'html':'UTF-8'] mod='snowflakesmeg'}
+                {/if}
             </div>
         {elseif $sfm_status == 'waiting'}
             <div class="alert alert-info" style="margin-bottom: 15px;">
@@ -62,7 +72,7 @@
             style="font-size: {$sfm_size|escape:'html':'UTF-8'}em; --sfm-color: {$sfm_color|escape:'html':'UTF-8'};">
             {foreach $sfm_preview_flakes as $flake}
                 <span class="sfm-preview__flake{if $flake.is_snow} sfm-preview__flake--snow{/if}"
-                    style="left: {$flake.left|escape:'html':'UTF-8'}%; font-size: {$flake.scale|escape:'html':'UTF-8'}em; animation-duration: {$flake.fall|escape:'html':'UTF-8'}s; animation-delay: -{$flake.fall_delay|escape:'html':'UTF-8'}s;">{$flake.glyph|escape:'html':'UTF-8'}</span>
+                    style="left: {$flake.left|escape:'html':'UTF-8'}%; font-size: {$flake.scale|escape:'html':'UTF-8'}em; animation-duration: {$flake.fall|escape:'html':'UTF-8'}s; animation-delay: -{$flake.fall_delay|escape:'html':'UTF-8'}s;{if $flake.color} color: {$flake.color|escape:'html':'UTF-8'};{/if}">{$flake.glyph|escape:'html':'UTF-8'}</span>
             {/foreach}
         </div>
         <p class="help-block" style="margin-bottom: 0;">

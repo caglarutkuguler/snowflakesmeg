@@ -58,6 +58,22 @@
     }
 }
 
+/* Leaves and confetti turn while they drift. */
+.snowflakesmeg__sway--tumble {
+    animation-name: snowflakesmeg-tumble;
+}
+
+@keyframes snowflakesmeg-tumble {
+    0%,
+    100% {
+        transform: translateX(0) rotate(-35deg);
+    }
+
+    50% {
+        transform: translateX(60px) rotate(35deg);
+    }
+}
+
 /* Respect visitors who asked their device to reduce animations. */
 @media (prefers-reduced-motion: reduce) {
     .snowflakesmeg {

@@ -117,3 +117,13 @@ $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b0
 $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'De acuerdo, no volveremos a preguntar.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Reciba las actualizaciones de este módulo con un clic: instale el módulo gratuito MEG Venture Updates.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Cómo funciona';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_0daa6b6cbc37695bdaef5742d180b0e3'] = 'Nieve y efectos de temporada - Navidad, Otoño, Halloween, San Valentín y Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_aac6ac79186b7f528783f57897f09f6f'] = 'Automático, sigue el calendario: corazones del 7 al 14 de febrero, hojas de otoño desde el 23 de septiembre, Halloween del 24 al 31 de octubre, confeti desde el lunes anterior al Black Friday hasta el Cyber Monday, mezcla navideña del 1 al 26 de diciembre y nevada clásica hasta el 6 de febrero. No se muestra nada el resto del año.';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_577b238517c6df9d205985e416fedaa1'] = 'Automático - sigue el calendario';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_3360f21b3198d1a3e746ae2e4b9dfe14'] = 'Hojas de otoño';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_1d75493cf065acf9c3740d2352c0dc81'] = 'Corazones de San Valentín';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_ff7f9b8de5f1813ef394bf533bb5a526'] = 'Confeti de Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>configure_56fca7003166639e4f298f0fb2499e61'] = 'Calendario automático: hoy sus visitantes ven %s.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_75f446c93fa3fe450251db179b046cf1'] = 'El calendario automático no muestra nada hoy.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_c6759a6e343fc02361a7e109a0dac012'] = 'Siguiente: %1$s, desde el %2$s. La vista previa de abajo lo muestra.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_2f8bd4da79853ebb71cecd4e5cebac0e'] = 'Elija un tema: nevada clásica, mezcla navideña, hojas de otoño, Halloween, corazones de San Valentín o confeti de Black Friday, o deje que el calendario lo elija por usted.';

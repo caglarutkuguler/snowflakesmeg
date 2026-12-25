@@ -1,15 +1,16 @@
-# Snow Effects - Christmas & Winter Atmosphere
+# Snow and Seasonal Effects - Christmas, Autumn, Halloween, Valentine and Black Friday
 
-A PrestaShop module that adds a snowfall effect to every page of your shop, in pure CSS. Choose a classic white snowfall or a festive Christmas mix, set the season dates once, and the snow starts and stops by itself.
+A PrestaShop module that adds a falling-decoration effect to every page of your shop, in pure CSS. Choose a classic white snowfall, a festive Christmas mix, autumn leaves, Halloween, Valentine hearts or Black Friday confetti - or let the calendar change the theme by itself through the year.
 
-Module folder name: `snowflakesmeg` · Version 2.1.2 · PrestaShop 1.7.0 and above
+Module folder name: `snowflakesmeg` · Version 2.2.0 · PrestaShop 1.7.0 and above
 
 **Installable zip:** the archive GitHub generates on the releases page is a source snapshot, not an installable module — PrestaShop rejects it because the folder inside carries the version number. Download the ready-to-install zip from [megventure.com](https://megventure.com/en/free-modules/65-prestashop-snow-effect-christmas-snowfall-8691246247643.html).
 
 ## Highlights
 
 - **Pure CSS** - no JavaScript, no jQuery, no external files or fonts. Nothing is loaded from third-party servers, so the effect is GDPR-friendly and adds no measurable weight to your pages.
-- **Two themes** - classic snowflakes, or a Christmas mix that scatters bells, music notes, trees, snowmen and gifts between the flakes.
+- **Six themes** - classic snowflakes, a Christmas mix that scatters bells, music notes, trees, snowmen and gifts between the flakes, autumn leaves, Halloween (pumpkins, ghosts, bats), Valentine hearts and Black Friday confetti.
+- **Automatic calendar** - one choice that switches the theme through the year: hearts from 7 to 14 February, autumn leaves from 23 September, Halloween from 24 to 31 October, confetti from the Monday before Black Friday to Cyber Monday, the Christmas mix from 1 to 26 December and classic snow until 6 February. Nothing is shown for the rest of the year. The dates follow the northern-hemisphere seasons.
 - **Season scheduling** - optional first and last day of snow. Set December 1 to January 6 once and forget about it; the module compares the dates on every visit.
 - **Fully adjustable** - size, amount, fall speed (calm / normal / blizzard) and color of the flakes, plus a switch to hide the effect on phones.
 - **Natural motion** - every flake gets a random position, size and timing on each page load, and the animation starts mid-fall, so the screen is never empty and the pattern never repeats.
@@ -26,7 +27,7 @@ Module folder name: `snowflakesmeg` · Version 2.1.2 · PrestaShop 1.7.0 and abo
 | Setting | What it does | Default |
 | --- | --- | --- |
 | Let it snow | Master switch for the whole effect. | Enabled |
-| Theme | Classic snowfall, or Christmas mix with festive ornaments. | Classic |
+| Theme | Automatic (follows the calendar), Classic snowfall, Christmas mix, Autumn leaves, Halloween, Valentine hearts or Black Friday confetti. | Classic |
 | Snowfall intensity | Calm, Normal or Blizzard fall speed. | Normal |
 | Snowflake size | Base size relative to your theme text, 0.5-5. Each flake varies slightly around it. | 1.5 |
 | Number of snowflakes | 4-48 flakes on screen. | 12 |

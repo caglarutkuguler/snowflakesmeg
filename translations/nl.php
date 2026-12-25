@@ -117,3 +117,13 @@ $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b0
 $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Prima, we vragen het niet opnieuw.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Ontvang updates voor deze module met één klik: installeer de gratis module MEG Venture Updates.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Zo werkt het';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_0daa6b6cbc37695bdaef5742d180b0e3'] = 'Sneeuw en seizoenseffecten - Kerst, Herfst, Halloween, Valentijnsdag en Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_aac6ac79186b7f528783f57897f09f6f'] = 'Automatisch volgt de kalender: harten van 7 tot en met 14 februari, herfstbladeren vanaf 23 september, Halloween van 24 tot en met 31 oktober, confetti van de maandag vóór Black Friday tot en met Cyber Monday, kerstmix van 1 tot en met 26 december en klassieke sneeuwval tot en met 6 februari. In de rest van het jaar wordt niets getoond.';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_577b238517c6df9d205985e416fedaa1'] = 'Automatisch - volgt de kalender';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_3360f21b3198d1a3e746ae2e4b9dfe14'] = 'Herfstbladeren';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_1d75493cf065acf9c3740d2352c0dc81'] = 'Valentijnshartjes';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_ff7f9b8de5f1813ef394bf533bb5a526'] = 'Black Friday-confetti';
+$_MODULE['<{snowflakesmeg}prestashop>configure_56fca7003166639e4f298f0fb2499e61'] = 'Automatische kalender: vandaag zien uw bezoekers %s.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_75f446c93fa3fe450251db179b046cf1'] = 'De automatische kalender toont vandaag niets.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_c6759a6e343fc02361a7e109a0dac012'] = 'Volgende: %1$s, vanaf %2$s. Het voorbeeld hieronder laat het zien.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_2f8bd4da79853ebb71cecd4e5cebac0e'] = 'Kies een thema: klassieke sneeuwval, kerstmix, herfstbladeren, Halloween, valentijnshartjes of Black Friday-confetti - of laat de kalender voor u kiezen.';

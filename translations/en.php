@@ -115,3 +115,13 @@ $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b0
 $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Okay, we will not ask again.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Get updates for this module in one click: install the free MEG Venture Updates module.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'How it works';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_0daa6b6cbc37695bdaef5742d180b0e3'] = 'Snow and Seasonal Effects - Christmas, Autumn, Halloween, Valentine and Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_aac6ac79186b7f528783f57897f09f6f'] = 'Automatic follows the calendar: hearts from 7 to 14 February, autumn leaves from 23 September, Halloween from 24 to 31 October, confetti from the Monday before Black Friday to Cyber Monday, the Christmas mix from 1 to 26 December and classic snow until 6 February. Nothing is shown for the rest of the year.';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_577b238517c6df9d205985e416fedaa1'] = 'Automatic - follows the calendar';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_3360f21b3198d1a3e746ae2e4b9dfe14'] = 'Autumn leaves';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_1d75493cf065acf9c3740d2352c0dc81'] = 'Valentine hearts';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_ff7f9b8de5f1813ef394bf533bb5a526'] = 'Black Friday confetti';
+$_MODULE['<{snowflakesmeg}prestashop>configure_56fca7003166639e4f298f0fb2499e61'] = 'Automatic calendar: today your visitors see %s.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_75f446c93fa3fe450251db179b046cf1'] = 'The automatic calendar shows nothing today.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_c6759a6e343fc02361a7e109a0dac012'] = 'Next: %1$s, from %2$s. The preview below shows it.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_2f8bd4da79853ebb71cecd4e5cebac0e'] = 'Pick a theme: classic snowfall, the Christmas mix, autumn leaves, Halloween, Valentine hearts or Black Friday confetti - or let the calendar choose for you.';

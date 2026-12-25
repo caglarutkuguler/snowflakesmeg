@@ -117,3 +117,13 @@ $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b0
 $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Entendu, nous ne le redemanderons pas.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Recevez les mises à jour de ce module en un clic : installez le module gratuit MEG Venture Updates.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Comment ça marche';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_0daa6b6cbc37695bdaef5742d180b0e3'] = 'Neige et effets saisonniers - Noël, Automne, Halloween, Saint-Valentin et Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_aac6ac79186b7f528783f57897f09f6f'] = 'Automatique, selon le calendrier : cœurs du 7 au 14 février, feuilles d’automne à partir du 23 septembre, Halloween du 24 au 31 octobre, confettis du lundi précédant le Black Friday jusqu’au Cyber Monday, mélange de Noël du 1er au 26 décembre et chute de neige classique jusqu’au 6 février. Rien n’est affiché le reste de l’année.';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_577b238517c6df9d205985e416fedaa1'] = 'Automatique - suit le calendrier';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_3360f21b3198d1a3e746ae2e4b9dfe14'] = 'Feuilles d’automne';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_1d75493cf065acf9c3740d2352c0dc81'] = 'Cœurs de la Saint-Valentin';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_ff7f9b8de5f1813ef394bf533bb5a526'] = 'Confettis Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>configure_56fca7003166639e4f298f0fb2499e61'] = 'Calendrier automatique : aujourd’hui, vos visiteurs voient %s.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_75f446c93fa3fe450251db179b046cf1'] = 'Le calendrier automatique n’affiche rien aujourd’hui.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_c6759a6e343fc02361a7e109a0dac012'] = 'Suivant : %1$s, à partir du %2$s. L’aperçu ci-dessous le montre.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_2f8bd4da79853ebb71cecd4e5cebac0e'] = 'Choisissez un thème : chute de neige classique, mélange de Noël, feuilles d’automne, Halloween, cœurs de la Saint-Valentin ou confettis Black Friday - ou laissez le calendrier choisir pour vous.';

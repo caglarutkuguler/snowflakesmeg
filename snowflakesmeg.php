@@ -24,6 +24,8 @@ if (!interface_exists('WidgetInterface', false)
     class_alias('PrestaShop\\PrestaShop\\Core\\Module\\WidgetInterface', 'WidgetInterface');
 }
 
+require_once dirname(__FILE__) . '/classes/SnowflakesmegSeasons.php';
+
 class Snowflakesmeg extends Module implements WidgetInterface
 {
     const MIN_SIZE = 0.5;
@@ -34,7 +36,8 @@ class Snowflakesmeg extends Module implements WidgetInterface
     /** @var array Fall duration in seconds for each snowfall intensity. */
     const SPEEDS = array('calm' => 16, 'normal' => 10, 'blizzard' => 6);
 
-    const THEMES = array('classic', 'christmas');
+    /** "auto" follows SnowflakesmegSeasons::calendar(); the others are picked by hand. */
+    const THEMES = array('auto', 'classic', 'christmas', 'autumn', 'halloween', 'valentine', 'blackfriday');
 
     private $html = '';
 
@@ -45,7 +48,7 @@ class Snowflakesmeg extends Module implements WidgetInterface
     {
         $this->name = 'snowflakesmeg';
         $this->tab = 'front_office_features';
-        $this->version = '2.1.2';
+        $this->version = '2.2.0';
         $this->author = 'MEG Venture';
         $this->need_instance = 0;
         $this->module_key = 'a67eacc637922bc344faab514f05f59a';
@@ -54,7 +57,7 @@ class Snowflakesmeg extends Module implements WidgetInterface
 
         parent::__construct();
 
-        $this->displayName = $this->l('Snow Effects - Christmas and Winter Atmosphere');
+        $this->displayName = $this->l('Snow and Seasonal Effects - Christmas, Autumn, Halloween, Valentine and Black Friday');
         $this->description = $this->l('Delight your visitors with a gentle snowfall or a festive Christmas mix, in pure CSS: no JavaScript, no external files, no impact on page speed. Set the season dates once and the snow starts and stops by itself.');
         $this->confirmUninstall = $this->l('The snow effect and its settings will be removed from your shop. Do you want to continue?');
     }
@@ -161,7 +164,7 @@ class Snowflakesmeg extends Module implements WidgetInterface
         }
 
         $this->context->smarty->assign($this->getStatusVariables() + array(
-            'sfm_preview_flakes' => $this->buildFlakes(10, Configuration::get('SNOWFLAKESMEG_THEME')),
+            'sfm_preview_flakes' => $this->buildFlakes(10, $this->previewTheme()),
             'sfm_size' => $this->getFlakeSize(),
             'sfm_color' => $this->getFlakeColor(),
         ));
@@ -183,21 +186,77 @@ class Snowflakesmeg extends Module implements WidgetInterface
         $from = (string) Configuration::get('SNOWFLAKESMEG_FROM');
         $to = (string) Configuration::get('SNOWFLAKESMEG_TO');
 
+        $auto = Configuration::get('SNOWFLAKESMEG_THEME') === 'auto';
         if (!(int) Configuration::get('SNOWFLAKESMEG_ENABLED')) {
             $status = 'disabled';
         } elseif ($from !== '' && $today < $from) {
             $status = 'waiting';
         } elseif ($to !== '' && $today > $to) {
             $status = 'ended';
+        } elseif ($auto && SnowflakesmegSeasons::themeOn($today) === '') {
+            $status = 'idle';
         } else {
             $status = 'live';
         }
+        $next = SnowflakesmegSeasons::next($today);
 
         return array(
+            'sfm_auto' => $auto,
+            'sfm_today_label' => $this->themeLabel(SnowflakesmegSeasons::themeOn($today)),
+            'sfm_next_label' => $this->themeLabel($next['theme']),
+            'sfm_next_date' => $next['date'],
             'sfm_status' => $status,
             'sfm_from' => $from,
             'sfm_to' => $to,
         );
+    }
+
+    /**
+     * @param string $theme
+     *
+     * @return string the name the theme has in the settings form, '' for no theme
+     */
+    private function themeLabel($theme)
+    {
+        $labels = array(
+            'classic' => $this->l('Classic snowfall'),
+            'christmas' => $this->l('Christmas mix (snow + festive ornaments)'),
+            'autumn' => $this->l('Autumn leaves'),
+            'halloween' => $this->l('Halloween'),
+            'valentine' => $this->l('Valentine hearts'),
+            'blackfriday' => $this->l('Black Friday confetti'),
+        );
+
+        return isset($labels[$theme]) ? $labels[$theme] : '';
+    }
+
+    /**
+     * The theme visitors get today: the saved one, or the calendar's when
+     * the saved one is "auto" ('' on a day the calendar shows nothing).
+     */
+    private function effectiveTheme()
+    {
+        $theme = (string) Configuration::get('SNOWFLAKESMEG_THEME');
+        if ($theme === 'auto') {
+            return SnowflakesmegSeasons::themeOn(date('Y-m-d'));
+        }
+
+        return in_array($theme, SnowflakesmegSeasons::themes(), true) ? $theme : 'classic';
+    }
+
+    /**
+     * The configuration page always previews something: on a day the
+     * calendar shows nothing, the theme that comes next.
+     */
+    private function previewTheme()
+    {
+        $theme = $this->effectiveTheme();
+        if ($theme === '') {
+            $next = SnowflakesmegSeasons::next(date('Y-m-d'));
+            $theme = $next['theme'] !== '' ? $next['theme'] : 'classic';
+        }
+
+        return $theme;
     }
 
     private function getConfigureUrl($params = '')
@@ -331,11 +390,16 @@ class Snowflakesmeg extends Module implements WidgetInterface
                         'type' => 'select',
                         'label' => $this->l('Theme'),
                         'name' => 'SNOWFLAKESMEG_THEME',
-                        'desc' => $this->l('The Christmas mix scatters bells, music notes, trees, snowmen and gifts between the snowflakes.'),
+                        'desc' => $this->l('Automatic follows the calendar: hearts from 7 to 14 February, autumn leaves from 23 September, Halloween from 24 to 31 October, confetti from the Monday before Black Friday to Cyber Monday, the Christmas mix from 1 to 26 December and classic snow until 6 February. Nothing is shown for the rest of the year.'),
                         'options' => array(
                             'query' => array(
-                                array('id' => 'classic', 'name' => $this->l('Classic snowfall')),
-                                array('id' => 'christmas', 'name' => $this->l('Christmas mix (snow + festive ornaments)')),
+                                array('id' => 'auto', 'name' => $this->l('Automatic - follows the calendar')),
+                                array('id' => 'classic', 'name' => $this->themeLabel('classic')),
+                                array('id' => 'christmas', 'name' => $this->themeLabel('christmas')),
+                                array('id' => 'autumn', 'name' => $this->themeLabel('autumn')),
+                                array('id' => 'halloween', 'name' => $this->themeLabel('halloween')),
+                                array('id' => 'valentine', 'name' => $this->themeLabel('valentine')),
+                                array('id' => 'blackfriday', 'name' => $this->themeLabel('blackfriday')),
                             ),
                             'id' => 'id',
                             'name' => 'name',
@@ -435,8 +499,12 @@ class Snowflakesmeg extends Module implements WidgetInterface
             return false;
         }
         $to = (string) Configuration::get('SNOWFLAKESMEG_TO');
+        if ($to !== '' && $today > $to) {
+            return false;
+        }
 
-        return !($to !== '' && $today > $to);
+        // With the automatic calendar there are days with nothing to show.
+        return $this->effectiveTheme() !== '';
     }
 
     public function hookActionFrontControllerSetMedia()
@@ -480,7 +548,7 @@ class Snowflakesmeg extends Module implements WidgetInterface
         return array(
             'sfm_flakes' => $this->buildFlakes(
                 min(max($density ?: 12, self::MIN_DENSITY), self::MAX_DENSITY),
-                Configuration::get('SNOWFLAKESMEG_THEME')
+                $this->effectiveTheme()
             ),
             'sfm_size' => $this->getFlakeSize(),
             'sfm_color' => $this->getFlakeColor(),
@@ -496,21 +564,24 @@ class Snowflakesmeg extends Module implements WidgetInterface
      */
     private function buildFlakes($count, $theme)
     {
-        $snow = array('❅', '❆', '❄');
-        $ornaments = array('🔔', '🎵', '🎄', '⛄', '🎁');
+        $recipe = SnowflakesmegSeasons::recipe($theme);
         $baseFall = $this->getFallDuration();
 
         $flakes = array();
         for ($i = 0; $i < $count; $i++) {
-            // The Christmas mix slips roughly one ornament in every three flakes.
-            $isSnow = $theme !== 'christmas' || mt_rand(0, 2) > 0;
-            $glyphs = $isSnow ? $snow : $ornaments;
+            // The Christmas mix slips roughly one ornament in every three flakes;
+            // the other seasonal themes have no snow at all.
+            $share = (int) $recipe['extra_share'];
+            $isSnow = $share === 0 || ($share > 1 && mt_rand(0, $share - 1) > 0);
+            $glyphs = $isSnow ? $recipe['snow'] : $recipe['extra'];
             $fall = $baseFall * mt_rand(80, 140) / 100;
             $sway = mt_rand(25, 45) / 10;
 
             $flakes[] = array(
                 'glyph' => $glyphs[mt_rand(0, count($glyphs) - 1)],
                 'is_snow' => $isSnow,
+                'color' => !$isSnow && $recipe['colors'] ? $recipe['colors'][mt_rand(0, count($recipe['colors']) - 1)] : '',
+                'tumble' => !$isSnow && $recipe['tumble'],
                 'left' => mt_rand(0, 97),
                 'scale' => self::cssNumber(mt_rand(70, 140) / 100),
                 'fall' => self::cssNumber($fall),

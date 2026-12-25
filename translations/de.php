@@ -117,3 +117,13 @@ $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b0
 $_MODULE['<{snowflakesmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'In Ordnung, wir fragen nicht erneut.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Updates für dieses Modul mit einem Klick: Installieren Sie das kostenlose Modul MEG Venture Updates.';
 $_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'So funktioniert’s';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_0daa6b6cbc37695bdaef5742d180b0e3'] = 'Schnee und saisonale Effekte - Weihnachten, Herbst, Halloween, Valentinstag und Black Friday';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_aac6ac79186b7f528783f57897f09f6f'] = 'Automatisch richtet sich nach dem Kalender: Herzen vom 7. bis 14. Februar, Herbstblätter ab dem 23. September, Halloween vom 24. bis 31. Oktober, Konfetti vom Montag vor dem Black Friday bis zum Cyber Monday, Weihnachtsmix vom 1. bis 26. Dezember und klassischer Schneefall bis zum 6. Februar. Im restlichen Jahr wird nichts angezeigt.';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_577b238517c6df9d205985e416fedaa1'] = 'Automatisch - richtet sich nach dem Kalender';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_3360f21b3198d1a3e746ae2e4b9dfe14'] = 'Herbstblätter';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_1d75493cf065acf9c3740d2352c0dc81'] = 'Valentinstag-Herzen';
+$_MODULE['<{snowflakesmeg}prestashop>snowflakesmeg_ff7f9b8de5f1813ef394bf533bb5a526'] = 'Black-Friday-Konfetti';
+$_MODULE['<{snowflakesmeg}prestashop>configure_56fca7003166639e4f298f0fb2499e61'] = 'Automatischer Kalender: Heute sehen Ihre Besucher %s.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_75f446c93fa3fe450251db179b046cf1'] = 'Der automatische Kalender zeigt heute nichts an.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_c6759a6e343fc02361a7e109a0dac012'] = 'Als Nächstes: %1$s, ab %2$s. Die Vorschau unten zeigt es.';
+$_MODULE['<{snowflakesmeg}prestashop>configure_2f8bd4da79853ebb71cecd4e5cebac0e'] = 'Wählen Sie ein Thema: klassischer Schneefall, Weihnachtsmix, Herbstblätter, Halloween, Valentinstag-Herzen oder Black-Friday-Konfetti - oder lassen Sie den Kalender für Sie wählen.';
