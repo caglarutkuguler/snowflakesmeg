@@ -128,8 +128,9 @@ class SnowflakesmegSeasons
             case 'valentine':
                 return array('snow' => array(), 'extra' => array("\xF0\x9F\x92\x95", "\xF0\x9F\x92\x96", "\xF0\x9F\x92\x98", "\xF0\x9F\x92\x97", "\xF0\x9F\x8C\xB9"), 'extra_share' => 1, 'colors' => array(), 'tumble' => false);
             case 'blackfriday':
-                // Plain shapes, each in one of the colors: confetti.
-                return array('snow' => array(), 'extra' => array("\xE2\x96\xA0", "\xE2\x97\x8F", "\xE2\x96\xB2", "\xE2\x97\x86", "\xE2\x96\xAC"), 'extra_share' => 1, 'colors' => array('#f5c518', '#e63946', '#ffffff', '#2a9d8f', '#ff6fb5', '#4d9de0'), 'tumble' => true);
+                // Plain shapes, each in one of the colors: confetti. No white or black piece,
+                // which would vanish on a light or a dark theme.
+                return array('snow' => array(), 'extra' => array("\xE2\x96\xA0", "\xE2\x97\x8F", "\xE2\x96\xB2", "\xE2\x97\x86", "\xE2\x96\xAC"), 'extra_share' => 1, 'colors' => array('#f5c518', '#e63946', '#8e44ad', '#2a9d8f', '#ff6fb5', '#4d9de0'), 'tumble' => true);
             default:
                 return array('snow' => $snow, 'extra' => array(), 'extra_share' => 0, 'colors' => array(), 'tumble' => false);
         }
